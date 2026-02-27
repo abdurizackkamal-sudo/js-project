@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simple Dashboard App</title>
+<link rel="stylesheet" href="log.css">
+</head>
+<body>
+
+<!-- LOGIN -->
+<div class="auth" id="loginPage">
+    <div class="box">
+        <h2>Login</h2>
+        <input type="email" id="loginEmail" placeholder="Email">
+        <input type="password" id="loginPassword" placeholder="Password">
+        <button onclick="login()">Login</button>
+        <p>No account? <a href="#" onclick="showSignup()">Sign Up</a></p>
+    </div>
+</div>
+
+<!-- SIGNUP -->
+<div class="auth" id="signupPage" style="display:none;">
+    <div class="box">
+        <h2>Sign Up</h2>
+        <input type="text" id="name" placeholder="Full Name">
+        <input type="email" id="email" placeholder="Email">
+        <input type="password" id="password" placeholder="Password">
+        <button onclick="register()">Register</button>
+        <p>Have account? <a href="#" onclick="showLogin()">Login</a></p>
+    </div>
+</div>
+
+<!-- DASHBOARD -->
+<div class="dashboard" id="dashboard">
+    <div class="navbar">
+        Dashboard
+        <button style="float:right;background:red;" onclick="logout()">Logout</button>
+    </div>
+
+    <div class="container">
+        <input type="text" id="dataInput" placeholder="Enter Data">
+        <button onclick="addData()">Add</button>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>#</th>
+                    <th>Data</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody id="tableBody"></tbody>
+        </table>
+    </div>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
+
